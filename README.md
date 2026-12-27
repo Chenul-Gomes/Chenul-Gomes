@@ -2,8 +2,6 @@
 
 I'm an Astrophysics student at Carleton University who loves making sense out of chaos! Finding patterns in things that seem unpredictable or random. That's what drew me to data science. I use domain knowledge from astrophysics as a lens for rigorous analytical thinking, and I build projects that span statistical analysis, machine learning, and interactive visualization.
 
-Currently building an AI-powered stock and crypto research agent.
-
 Open to data science co-ops and internships in Ottawa and beyond.
 
 ---
